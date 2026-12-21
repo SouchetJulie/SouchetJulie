@@ -21,14 +21,22 @@ Ma méthode : partir de l'existant, repérer ses limites, puis le rendre plus fi
 - **Pratique du cloud** : principalement AWS, avec EC2 et IAM comme points forts, ainsi que S3, Secrets Manager, ECR, CloudFormation, EFS, SSM, VPC, Route 53, Lambda, CloudWatch et Bedrock ; plus ponctuellement OCI et Azure. De la configuration des ressources à leur intégration dans les outils et pipelines d'automatisation.
 - **Modernisation de code legacy** : des scripts Python historiques réécrits sous forme de modules configurables et testables.
 - **Developer Experience** : paramètres dynamiques, retours lisibles, documentation complète, et promotion de la revue de code jusqu'à ce qu'elle devienne un réflexe dans l'équipe.
+- **Agentic engineering** : je développe avec des agents de code (Claude Code) dans un cadre que j'ai conçu : règles et verrous, bac à sable, agents spécialisés, mémoire de projet. Je cadre, je découpe, je relis chaque changement : l'agent accélère, la conception et la qualité restent les miennes.
 
 ## 🧰 Boîte à outils
 
 | Niveau | Technologies |
 | --- | --- |
-| **Autonome** | Python · TypeScript / JavaScript · React · Node.js · Shell / Bash · Git · Documentation technique |
-| **Bonne maîtrise** | Jenkins (Groovy, shared libraries) · GitHub Actions · Docker · Docker Compose · Terraform / Terragrunt · AWS (EC2, IAM, S3, Secrets Manager, ECR, CloudFormation…) · SQL |
-| **Notions et usage ponctuel** | OCI · Azure · Kubernetes · Helm · ArgoCD / GitOps · Elastic · Grafana · Loki · Prometheus |
+| **Autonome** | Python · TypeScript / JavaScript · React · Node.js · Shell / Bash · Git · Claude Code (agentic engineering) · Documentation technique |
+| **Bonne maîtrise** | Jenkins (Groovy, shared libraries) · GitHub Actions · Docker · Docker Compose · Terraform / Terragrunt · AWS (EC2, IAM, S3, Secrets Manager, ECR, CloudFormation…) |
+| **Notions et usage ponctuel** | OCI · Azure · Kubernetes · Helm · ArgoCD / GitOps · Elastic · Grafana · Loki · Prometheus · SQL |
+
+## 🧪 Projets perso
+
+- **nyw** · *en développement* — Revue de code adversariale à budget borné, open source : un relecteur et un critique LLM s'affrontent, un orchestrateur déterministe tranche. Conception terminée, premier jalon en cours.
+- **Analyse de risque des plans Terraform** · *conception* — CLI qui classe par risque chaque changement d'un plan Terragrunt/Terraform et échoue au-delà d'un seuil, pour l'utiliser en CI. Architecture décidée (7 ADR), code pas encore commencé.
+- **image-compressor** · *utilisable* — Script qui compresse en WebP toutes les images d'une arborescence, en ignorant les gains trop faibles et en gardant les originaux par défaut.
+- **Ce site** · *utilisable* — Site bilingue dont le contenu génère aussi mon README de profil GitHub. Testé (unitaire, accessibilité, Lighthouse) puis déployé par GitHub Actions.
 
 ## 📈 En ce moment
 
